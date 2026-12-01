@@ -5,7 +5,7 @@
 A practical software quality assurance portfolio project focused on testing the Todoist mobile application. The project demonstrates a structured approach to mobile application analysis, test design, execution, defect reporting, and quality assessment.
 
 **Author:** Tal Katriel  
-**Project status:** In progress  
+**Project status:** **In progress**  
 **Application under test:** [Todoist](https://todoist.com/)
 
 ## Testing Scope
